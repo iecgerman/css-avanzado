@@ -1,0 +1,28 @@
+/* 1. Agrupa todos los títulos h2 y h3 dentro de las 3 secciones */
+:is(.servicios, .testimonios, .preguntas) :is(h2, h3) {
+      color: #1a1a1a;
+      margin-bottom: 0.5rem;
+}
+
+/* 2. Estilo base para ambos: botón nativo y enlace con clase .boton */
+:is(button, a.boton) {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      background-color: #ff7a00;
+      color: #ffffff;
+      text-decoration: none;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition:
+            transform 0.2s ease,
+            opacity 0.2s ease;
+      font-family: inherit;
+      font-size: 1rem;
+}
+
+/* 3. Efecto hover compartido sin repetir selectores */
+:is(button, a.boton):hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+}
