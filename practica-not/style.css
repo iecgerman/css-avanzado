@@ -1,0 +1,17 @@
+p:not(.distinto) {
+      color: blueviolet;
+      font-style: italic;
+}
+
+/* Aplica margen inferior a todos los items, excepto al último */
+.lista-servicios li:not(:last-child) {
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #333333;
+      padding-bottom: 1rem;
+}
+
+/* Botones desactivados: todos los botones responden al hover excepto los disabled */
+button:not(:disabled):hover {
+      background-color: #ff7a00;
+      cursor: pointer;
+}
